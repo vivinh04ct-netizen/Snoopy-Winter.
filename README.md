@@ -5761,3 +5761,27 @@ requestAnimationFrame(mainLoop);
 </script>
 </body>
 </html>
+@media screen and (max-width: 600px) {
+  /* Thu nhỏ thanh trạng thái trên cùng để không bị tràn hàng */
+  .top-bar, .status-container { /* Thay bằng tên class/id thực tế của thanh trạng thái */
+    flex-wrap: wrap;
+    font-size: 12px;
+    padding: 5px;
+    gap: 5px;
+  }
+
+  /* Đẩy tiêu đề Snoopy Winter và phần thời tiết xuống dưới thanh trạng thái */
+  h1, .game-title, .weather-info { /* Thay bằng tên class/id thực tế của tiêu đề */
+    margin-top: 80px; 
+    font-size: 24px;
+  }
+
+  /* Chỉnh lại hộp thoại thông báo ngôi sao băng không đè lên thời tiết */
+  .notification-box, .toast-message { /* Thay bằng tên class/id thực tế của hộp thông báo */
+    top: 140px;
+    width: 90%;
+    font-size: 13px;
+  }
+}
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
